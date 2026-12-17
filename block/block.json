@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dimenzum/experience",
+  "version": "1.1.0",
+  "title": "Dimenzum AR",
+  "category": "embed",
+  "icon": "visibility",
+  "description": "Try it in AR button or an inline AR experience from Dimenzum Studio.",
+  "keywords": ["ar", "augmented reality", "3d", "try on"],
+  "textdomain": "dimenzum",
+  "attributes": {
+    "project": { "type": "string", "default": "" },
+    "mode": { "type": "string", "enum": ["button", "inline"], "default": "button" },
+    "label": { "type": "string", "default": "" },
+    "height": { "type": "number", "default": 600 },
+    "color": { "type": "string", "default": "" }
+  },
+  "supports": { "html": false, "align": ["wide", "full"] },
+  "editorScript": "file:./index.js"
+}
